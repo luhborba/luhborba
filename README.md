@@ -91,7 +91,7 @@ Link do Repositório: https://github.com/luhborba/fabricgov
 -- Adicionado Automaticamente através do GitHub Actions --
 
 <!-- YOUTUBE:START --><table><tr><td><a href="https://www.youtube.com/watch?v=r7LVLVddT5Y"><img width="140px" src="https://i.ytimg.com/vi/r7LVLVddT5Y/mqdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=r7LVLVddT5Y">Trabalhando com Dados na Gringa: +R$ 40 mil/mês | Carreira Internacional e Microsoft Fabric</a><br/>Sep 29, 2026</td></tr></table>
+<td><a href="https://www.youtube.com/watch?v=r7LVLVddT5Y">Trabalhando com Dados na Gringa: +R$ 40 mil/mês | Carreira Internacional e Microsoft Fabric</a><br/>Oct 7, 2026</td></tr></table>
 <table><tr><td><a href="https://www.youtube.com/watch?v=Yr9kWVGXl_8"><img width="140px" src="https://i.ytimg.com/vi/Yr9kWVGXl_8/mqdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=Yr9kWVGXl_8">Power BI vs Vibe Coding: Qual é o Mais Eficiente? Opinião Rápida</a><br/>Sep 18, 2026</td></tr></table>
 <table><tr><td><a href="https://www.youtube.com/watch?v=bPUGzrT8TZc"><img width="140px" src="https://i.ytimg.com/vi/bPUGzrT8TZc/mqdefault.jpg"></a></td>
